@@ -1,0 +1,47 @@
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  table-layout: fixed;
+}
+
+th, td {
+  text-align: left;
+  font-size: 14px;
+  padding: 0.75rem 0.75rem;
+}
+
+thead th {
+  border-bottom: 2px solid #ddd;
+  padding: 0.75rem;
+  background: #fafafa;
+  color: #444;
+  text-align: left;
+}
+
+tbody tr:hover {
+  background: #f9fbff;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+  padding: 1rem;
+}
+
+.user-table th:nth-child(1),
+.user-table td:nth-child(1) {
+  width: 40%;
+}
+
+.user-table th:nth-child(2),
+.user-table td:nth-child(2) {
+  width: 25%;
+}
+
+.user-table th:nth-child(3),
+.user-table td:nth-child(3) {
+  width: 35%;
+}
+
+

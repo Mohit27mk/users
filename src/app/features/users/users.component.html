@@ -1,0 +1,19 @@
+<section class="users">
+  <div class="users__header">
+    <h2>Users</h2>
+    <app-search-bar [value]="query" (valueChange)="onSearch($event)"></app-search-bar>
+  </div>
+
+  <ng-container *ngIf="loading; else loaded">
+    <div class="users__loading">
+      <div class="spinner" aria-label="Loading"></div>
+      <span>Loading...</span>
+    </div>
+  </ng-container>
+  <ng-template #loaded>
+    <div *ngIf="error" class="users__error">{{ error }}</div>
+    <div class="table-wrapper">
+      <app-user-table [users]="filtered"></app-user-table>
+    </div>
+  </ng-template>
+</section>

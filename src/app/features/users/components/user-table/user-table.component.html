@@ -1,0 +1,20 @@
+<table class="user-table" aria-label="Users table">
+  <colgroup>
+    <col style="width: 40%" />
+    <col style="width: 25%" />
+    <col style="width: 35%" />
+  </colgroup>
+  <thead>
+    <tr>
+      <th style="text-align: left;">Name</th>
+      <th style="text-align: left;">Username</th>
+      <th style="text-align: left;">Email</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr app-user-row *ngFor="let user of users; trackBy: trackById" [user]="user"></tr>
+    <tr *ngIf="users.length === 0">
+      <td colspan="3" class="empty">No users found.</td>
+    </tr>
+  </tbody>
+</table>
